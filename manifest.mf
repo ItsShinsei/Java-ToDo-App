@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: todoapp.TodoUI
+Class-Path: lib/mariadb-java-client.jar
+
